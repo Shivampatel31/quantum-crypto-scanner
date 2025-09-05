@@ -1,0 +1,22 @@
+# Core dependencies
+pathlib2>=2.3.7
+typing-extensions>=4.0.0
+
+# Step 2: Enhanced analysis dependencies
+# Note: These are optional - fallback to enhanced regex if not available
+# tree-sitter>=0.20.0          # For AST parsing (optional)
+# tree-sitter-python>=0.20.0   # Python AST support (optional)
+# tree-sitter-java>=0.20.0     # Java AST support (optional)
+
+# XML processing for CBOM/SARIF
+lxml>=4.9.0
+
+# Development dependencies
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Optional enhanced dependencies (will gracefully degrade if missing)
+# semgrep>=1.45.0              # Static analysis (optional)
+# pyyaml>=6.0                  # YAML processing (optional)
+# jinja2>=3.1.0                # Template generation (optional)
+# click>=8.1.0    
